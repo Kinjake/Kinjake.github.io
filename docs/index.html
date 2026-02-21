@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>アダアフィレビューサイト</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="18歳以上向けのアダルトコンテンツレビューサイト">
+    <meta name="robots" content="index, follow">
+</head>
+<body>
+    <!-- 18歳以上確認バナー -->
+    <div id="age-verification" class="age-verification">
+        <div class="verification-content">
+            <h2>18歳以上確認</h2>
+            <p>このサイトは18歳以上の方のみ閲覧可能です。</p>
+            <p>18歳以上ですか？</p>
+            <div class="verification-buttons">
+                <button onclick="confirmAge()" class="yes-btn">はい (18歳以上)</button>
+                <button onclick="denyAge()" class="no-btn">いいえ (18歳未満)</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- メインコンテンツ -->
+    <div id="main-content" class="main-content" style="display: none;">
+        <header class="header">
+            <h1>アダアフィレビューサイト</h1>
+            <p>信頼性の高いアダルトコンテンツレビュー</p>
+        </header>
+
+        <nav class="nav">
+            <ul>
+                <li><a href="#home">ホーム</a></li>
+                <li><a href="#reviews">レビュー</a></li>
+                <li><a href="#ranking">ランキング</a></li>
+                <li><a href="#about">このサイトについて</a></li>
+            </ul>
+        </nav>
+
+        <main class="main">
+            <section id="home" class="section">
+                <h2>最新レビュー</h2>
+                <div class="review-grid">
+                    <article class="review-card">
+                        <img src="https://via.placeholder.com/300x200" alt="レビュー画像" class="review-image">
+                        <div class="review-content">
+                            <h3>新作レビュー サンプル1</h3>
+                            <div class="rating">⭐⭐⭐⭐⭐</div>
+                            <p>高画質で迫力のある作品です。ストーリーも面白く、コスパも良好です。</p>
+                            <a href="#review1" class="read-more">詳しく見る</a>
+                        </div>
+                    </article>
+
+                    <article class="review-card">
+                        <img src="https://via.placeholder.com/300x200" alt="レビュー画像" class="review-image">
+                        <div class="review-content">
+                            <h3>新作レビュー サンプル2</h3>
+                            <div class="rating">⭐⭐⭐⭐</div>
+                            <p>新しい技術が使われていて、画質が非常に綺麗です。おすすめです。</p>
+                            <a href="#review2" class="read-more">詳しく見る</a>
+                        </div>
+                    </article>
+
+                    <article class="review-card">
+                        <img src="https://via.placeholder.com/300x200" alt="レビュー画像" class="review-image">
+                        <div class="review-content">
+                            <h3>新作レビュー サンプル3</h3>
+                            <div class="rating">⭐⭐⭐⭐⭐</div>
+                            <p>出演者の演技が素晴らしく、ストーリーも引き込まれます。</p>
+                            <a href="#review3" class="read-more">詳しく見る</a>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section id="ranking" class="section">
+                <h2>今月のランキング</h2>
+                <div class="ranking-list">
+                    <div class="ranking-item">
+                        <span class="rank">1</span>
+                        <span class="title">人気作品 A</span>
+                        <span class="rating">⭐⭐⭐⭐⭐</span>
+                    </div>
+                    <div class="ranking-item">
+                        <span class="rank">2</span>
+                        <span class="title">人気作品 B</span>
+                        <span class="rating">⭐⭐⭐⭐</span>
+                    </div>
+                    <div class="ranking-item">
+                        <span class="rank">3</span>
+                        <span class="title">人気作品 C</span>
+                        <span class="rating">⭐⭐⭐⭐</span>
+                    </div>
+                </div>
+            </section>
+
+            <section id="about" class="section">
+                <h2>このサイトについて</h2>
+                <div class="about-content">
+                    <p>このサイトは18歳以上の方を対象とした、アダルトコンテンツのレビューサイトです。</p>
+                    <p>客観的な視点から、品質の高いコンテンツを厳選して紹介しています。</p>
+                    <p>アフィリエイトリンクを通じて、収益化を行っています。</p>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2026 アダアフィレビューサイト. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#privacy">プライバシーポリシー</a>
+                <a href="#terms">利用規約</a>
+                <a href="#contact">お問い合わせ</a>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
